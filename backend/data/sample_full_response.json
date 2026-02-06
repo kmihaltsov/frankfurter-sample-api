@@ -1,0 +1,27 @@
+{
+  "start": "2025-07-01",
+  "end": "2025-07-03",
+  "from": "EUR",
+  "to": "USD",
+  "start_rate": 1.081,
+  "end_rate": 1.093,
+  "total_pct_change": 1.11,
+  "mean_rate": 1.0867,
+  "days": [
+    {
+      "date": "2025-07-01",
+      "rate": 1.081,
+      "pct_change": null
+    },
+    {
+      "date": "2025-07-02",
+      "rate": 1.086,
+      "pct_change": 0.46
+    },
+    {
+      "date": "2025-07-03",
+      "rate": 1.093,
+      "pct_change": 0.64
+    }
+  ]
+}
